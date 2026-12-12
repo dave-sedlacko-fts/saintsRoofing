@@ -442,6 +442,11 @@ picture {
     background: var(--color-light);
 }
 
+/* FAQ and contact share a background; separate them when adjacent */
+.faq + .contact {
+    border-top: 1px solid var(--color-border);
+}
+
 .contact-grid {
     display: grid;
     grid-template-columns: 1fr 1.5fr;
@@ -877,6 +882,11 @@ picture {
 
     .contact-grid {
         grid-template-columns: 1fr;
+    }
+
+    /* On phones, show the form before the contact details */
+    .contact-form {
+        order: -1;
     }
 
     .hero-content h1 {

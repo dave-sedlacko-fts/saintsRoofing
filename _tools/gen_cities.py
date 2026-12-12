@@ -388,7 +388,7 @@ HEADER = '''    <header class="header">
                 <a href="/#projects">Projects</a>
                 <a href="/service-areas/">Service Areas</a>
                 <a href="/#faq">FAQ</a>
-                <a href="/#contact">Contact</a>
+                <a href="#estimate">Contact</a>
             </nav>
             <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
                 <span></span>
@@ -421,7 +421,7 @@ FOOTER = f'''    <footer class="footer">
                 <a href="/#services">Services</a>
                 <a href="/#projects">Projects</a>
                 <a href="/#faq">FAQ</a>
-                <a href="/#contact">Contact</a>
+                <a href="#estimate">Contact</a>
             </div>
             <div class="footer-links footer-cities">
                 <a href="/service-areas/">Service Areas:</a>
@@ -437,7 +437,7 @@ FOOTER = f'''    <footer class="footer">
     <!-- Mobile call bar -->
     <div class="mobile-cta" aria-label="Quick contact">
         <a href="{TEL}" class="mobile-cta-call">Call {PHONE}</a>
-        <a href="/#contact" class="mobile-cta-estimate">Free Estimate</a>
+        <a href="#estimate" class="mobile-cta-estimate">Free Estimate</a>
     </div>
 
     <script src="/script.js"></script>
@@ -470,7 +470,7 @@ def page_hero(h1, lede, crumbs):
 {breadcrumb_html(crumbs)}            <h1>{h1}</h1>
             <p>{lede}</p>
             <div class="hero-buttons">
-                <a href="/#contact" class="btn btn-primary">Get a Free Estimate</a>
+                <a href="#estimate" class="btn btn-primary">Get a Free Estimate</a>
                 <a href="{TEL}" class="btn btn-outline">Call {PHONE}</a>
             </div>
             <ul class="hero-trust">
@@ -484,15 +484,59 @@ def page_hero(h1, lede, crumbs):
 '''
 
 
-def cta_band(city=None):
-    where = f" in {city}" if city else ""
-    return f'''    <section class="cta-band">
+def estimate_section(page_label, city=None, area_text=None):
+    """Free-estimate section with the contact form. page_label goes into the
+    email subject and a hidden field so Eddie can see which page the lead came from."""
+    where = f" in {E(city)}" if city else ""
+    area = E(area_text) if area_text else "Youngstown, the Mahoning Valley, Stark County &amp; Western PA"
+    label = E(page_label)
+    return f'''    <section class="contact section" id="estimate">
         <div class="container">
-            <h2>Ready for a Free Roof Estimate{where}?</h2>
-            <p>Call us or send a message and we&rsquo;ll set up a time to look at your roof.</p>
-            <div class="hero-buttons">
-                <a href="{TEL}" class="btn btn-primary">Call {PHONE}</a>
-                <a href="/#contact" class="btn btn-outline">Send a Message</a>
+            <h2 class="section-title centered">Get a Free Roof Estimate{where}</h2>
+            <p class="section-subtitle">Tell us about your roof and we&rsquo;ll get back to you to set up a time. Prefer to talk? Call <a href="{TEL}">{PHONE}</a>.</p>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>Service Area</h3>
+                        <p>Based in Poland, OH</p>
+                        <p>Serving {area} &amp; surrounding areas. <a href="/service-areas/">See all service areas</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Phone</h3>
+                        <p><a href="{TEL}">{PHONE}</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Email</h3>
+                        <p><a href="mailto:{EMAIL}">{EMAIL}</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Why Saints Roofing</h3>
+                        <p>Licensed &amp; insured &middot; Locally owned &middot; Free estimates &middot; Help with insurance claims</p>
+                    </div>
+                </div>
+                <form class="contact-form" action="https://formsubmit.co/{EMAIL}" method="POST">
+                    <input type="hidden" name="_subject" value="New estimate request from Saints Roofing website &ndash; {label} page">
+                    <input type="hidden" name="_next" value="{SITE}/thank-you.html">
+                    <input type="hidden" name="page" value="{label}">
+                    <input type="text" name="_honey" style="display:none">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" autocomplete="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone" autocomplete="tel">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" autocomplete="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Request Free Estimate</button>
+                </form>
             </div>
         </div>
     </section>
@@ -590,7 +634,7 @@ def build_city(c):
         </div>
     </section>
 '''
-    out += cta_band(c["city"])
+    out += estimate_section(f'{c["city"]}, {c["state"]}', c["city"], f'{c["city"]}, {c["county"]}')
     others = "\n".join(f'                <a href="/{o["slug"]}/" class="area-chip">{o["city"]}, {o["state"]}</a>'
                        for o in CITIES if o is not c)
     out += f'''
@@ -643,7 +687,7 @@ def build_hub():
     </section>
 
 '''
-    out += cta_band()
+    out += estimate_section("Service Areas")
     out += FOOTER
     d = os.path.join(ROOT, "service-areas")
     os.makedirs(d, exist_ok=True)
