@@ -35,8 +35,7 @@ if (form) {
             headers: { 'Accept': 'application/json' }
         }).then(response => {
             if (response.ok) {
-                alert('Thank you for your message! We will get back to you soon.');
-                form.reset();
+                window.location.href = '/thank-you.html';
             } else {
                 alert('Something went wrong. Please try again or call us directly.');
             }
