@@ -3,6 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- ===== START: Google Ads tracking ===== -->
+    <!-- Google tag (from Google Ads) -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MBSDXJ9N"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
+    <!-- Click-to-call conversion: fires on every tel: link -->
+    <script>
+      document.addEventListener('click', function (e) {
+        var link = e.target.closest && e.target.closest('a[href^="tel:"]');
+        if (link) {
+          gtag('event', 'conversion', {
+            'send_to': 'AW-16915010731/OltgCOKCwsodEKup2oE_',
+            'value': 1.0,
+            'currency': 'USD'
+          });
+        }
+      });
+    </script>
+    <!-- ===== END: Google Ads tracking ===== -->
     <title>Roofing Service Areas in NE Ohio &amp; Western PA | Saints Roofing</title>
     <meta name="description" content="Saints Roofing LLC serves Youngstown, Boardman, Canton, New Castle, PA and the surrounding Mahoning Valley, Stark County and Lawrence County. Free estimates.">
     <link rel="canonical" href="https://saintsroofing-llc.com/service-areas/">

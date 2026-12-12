@@ -163,6 +163,28 @@ def head(title, desc, path, schemas, og_image="hero_image_compressed.jpeg"):
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- ===== START: Google Ads tracking ===== -->
+    <!-- Google tag (from Google Ads) -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MBSDXJ9N"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){{dataLayer.push(arguments);}}
+      gtag('js', new Date());
+    </script>
+    <!-- Click-to-call conversion: fires on every tel: link -->
+    <script>
+      document.addEventListener('click', function (e) {{
+        var link = e.target.closest && e.target.closest('a[href^="tel:"]');
+        if (link) {{
+          gtag('event', 'conversion', {{
+            'send_to': 'AW-16915010731/OltgCOKCwsodEKup2oE_',
+            'value': 1.0,
+            'currency': 'USD'
+          }});
+        }}
+      }});
+    </script>
+    <!-- ===== END: Google Ads tracking ===== -->
     <title>{E(title)}</title>
     <meta name="description" content="{E(desc)}">
     <link rel="canonical" href="{url}">
