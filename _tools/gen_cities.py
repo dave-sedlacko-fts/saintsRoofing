@@ -138,7 +138,165 @@ CITIES = [
              "Yes. Along with residential roofing, we handle commercial properties, including flat roofs and metal roofing."),
         ],
     },
+    {
+        "slug": "warren-oh",
+        "city": "Warren", "state": "OH", "state_full": "Ohio",
+        "county": "Trumbull County",
+        "title": "Roofing Contractor Warren, OH | Saints Roofing LLC",
+        "desc": "Roof repair, replacement & storm damage help in Warren, OH and Trumbull County. Licensed & insured roofer. Free estimates: (330) 942-5791.",
+        "lede": "Roof repair, replacement and storm damage help for Warren and Trumbull County homes and businesses.",
+        "photo": "3",
+        "intro": [
+            "Saints Roofing LLC serves homeowners and businesses throughout Warren and the rest of Trumbull County. It's a straight shot up from our base in Poland, so we can get out for estimates, inspections and repairs without a long wait.",
+            "Warren's housing runs from historic homes near Courthouse Square to post-war neighborhoods and newer houses in the surrounding townships. Whatever you have, we'll inspect the whole roof and tell you plainly whether it needs a repair or a replacement.",
+        ],
+        "challenges_title": "What Warren Roofs Deal With",
+        "challenges": [
+            ("Heavier snow farther north", "Warren and northern Trumbull County sit closer to Lake Erie's snowbelt than the southern Mahoning Valley, so roofs here see more snow, more ice dams and more freeze-thaw damage."),
+            ("Older homes and aging flashing", "Many homes in and around the city are decades old, with worn flashing at chimneys, vents and walls. Flashing failures cause a large share of leaks and can often be fixed without a new roof."),
+            ("Original roofs in the townships", "Houses in Howland, Champion, Bazetta and Cortland built in the 1980s through 2000s are often on their original shingles, which are now at or past their expected life."),
+            ("Wind and storm damage", "Strong spring and summer storms can lift and crease shingles. We'll inspect your roof and work with your insurance company if there's a claim."),
+        ],
+        "areas": "We serve Warren and nearby Trumbull County communities, including Howland Township, Champion, Bazetta, Cortland, Niles, Lordstown and Newton Falls.",
+        "faqs": [
+            ("Do you serve all of Trumbull County?",
+             "We serve Warren and the surrounding Trumbull County communities, including Howland, Champion, Bazetta, Cortland, Niles, Lordstown and Newton Falls. Call (330) 942-5791 to check whether we cover your address."),
+            ("Why do roofs in Warren get ice dams?",
+             "Ice dams form when heat escaping from the attic melts snow on the roof and the water refreezes at the colder eaves. Warren gets more snow than areas farther south, so good attic ventilation and ice-and-water shield along the eaves are especially important here."),
+            ("Do you help with storm damage insurance claims in Warren?",
+             "Yes. We assess storm damage and work with your insurance company to make the claims process as smooth as possible."),
+        ],
+    },
+    {
+        "slug": "salem-oh",
+        "city": "Salem", "state": "OH", "state_full": "Ohio",
+        "county": "Columbiana County",
+        "title": "Roofing Contractor Salem, OH | Saints Roofing LLC",
+        "desc": "Roof repair, replacement & storm damage help in Salem, OH and Columbiana County. Licensed & insured roofer. Free estimates: (330) 942-5791.",
+        "lede": "Roof repair, replacement and storm damage help for Salem and the surrounding Columbiana County communities.",
+        "photo": "5",
+        "intro": [
+            "Saints Roofing LLC serves Salem and the nearby towns and townships of Columbiana County. It's a short drive south from our base in Poland, so we're close enough to respond quickly when you need an estimate or a repair.",
+            "Salem has a long history and a lot of older homes, along with newer houses on the edges of town and in the surrounding countryside. We take the time to look at the whole roof and give you an honest recommendation for your home.",
+        ],
+        "challenges_title": "Roofing Needs Around Salem",
+        "challenges": [
+            ("Historic and older homes", "Salem's older neighborhoods have many homes with steep roofs, dormers, porches and chimneys. Those details need careful flashing to stay watertight, especially on houses with more than one layer of old shingles."),
+            ("Rural and open properties", "Homes and outbuildings on open land around Salem take the full force of the wind, which can lift and crease shingles even when damage isn't visible from the ground."),
+            ("Northeast Ohio winters", "Snow, ice dams and repeated freeze-thaw cycles work water under shingles. Good ventilation and ice-and-water protection help a new roof last."),
+            ("Roofs reaching the end of their life", "Asphalt shingles typically last 20 to 30 years. If your roof is in that range and showing curling, cracking or granule loss, a free inspection will tell you where it stands."),
+        ],
+        "areas": "We serve Salem and nearby Columbiana County communities, including Columbiana, Leetonia, Lisbon, Washingtonville, Damascus and Perry and Goshen Townships.",
+        "faqs": [
+            ("Do you work in Salem and Columbiana County?",
+             "Yes. We serve Salem and the surrounding area, including Columbiana, Leetonia, Lisbon, Washingtonville and Damascus. Call (330) 942-5791 to check whether we cover your address."),
+            ("Can you work on older homes in Salem?",
+             "Yes. Older homes often have steep, complex rooflines, chimneys and multiple layers of shingles. We inspect the whole roof first and explain your options before any work begins."),
+            ("Do you offer free estimates in Salem?",
+             "Yes. Estimates are always free. Call (330) 942-5791 or send us a message to schedule one."),
+        ],
+    },
+    {
+        "slug": "alliance-oh",
+        "city": "Alliance", "state": "OH", "state_full": "Ohio",
+        "county": "Stark County",
+        "title": "Roofing Contractor Alliance, OH | Saints Roofing LLC",
+        "desc": "Roof repair, replacement & storm damage help in Alliance, OH and the surrounding area. Licensed & insured roofer. Free estimates: (330) 942-5791.",
+        "lede": "Residential and commercial roofing for Alliance and the surrounding communities: repairs, full replacements and storm damage help.",
+        "photo": "about",
+        "intro": [
+            "Saints Roofing LLC serves homeowners, landlords and businesses in Alliance and the nearby communities on the eastern edge of Stark County. From a single leak to a full tear-off and replacement, we bring the same careful work to every job.",
+            "Alliance has a mix of older homes near downtown and the University of Mount Union, rental properties, and newer houses in the surrounding townships. We'll look at your roof and give you a straight answer about what it needs.",
+        ],
+        "challenges_title": "Roofing in Alliance",
+        "challenges": [
+            ("Older homes near downtown", "Many homes in Alliance's established neighborhoods have aging roofs, old flashing and multiple shingle layers that call for a careful tear-off and a check of the decking underneath."),
+            ("Rental and multi-unit properties", "Landlords need repairs done quickly and roofs that hold up without constant attention. We work on rental homes and multi-unit buildings as well as owner-occupied houses."),
+            ("Storm and wind damage", "Strong thunderstorms with wind and hail move through the area every spring and summer. We assess the damage and work with your insurance company on the claim."),
+            ("Winter wear", "Snow load, ice dams and freeze-thaw cycles all take a toll. Proper underlayment, ice-and-water shield and ventilation help a new roof last."),
+        ],
+        "areas": "We serve Alliance and nearby communities, including Sebring, Beloit, Marlboro, Lexington Township and Washington Township.",
+        "faqs": [
+            ("Do you work on rental properties in Alliance?",
+             "Yes. We repair and replace roofs on rental homes and multi-unit buildings as well as owner-occupied homes."),
+            ("Do you handle storm damage roof repair in Alliance?",
+             "Yes. We assess storm damage and work with your insurance company to make the claims process as smooth as possible."),
+            ("Do you offer free estimates in Alliance?",
+             "Yes. Estimates are always free. Call (330) 942-5791 or send us a message to schedule one."),
+        ],
+    },
+    {
+        "slug": "massillon-oh",
+        "city": "Massillon", "state": "OH", "state_full": "Ohio",
+        "county": "Stark County",
+        "title": "Roofing Contractor Massillon, OH | Saints Roofing LLC",
+        "desc": "Roof repair, replacement & storm damage help in Massillon, OH and western Stark County. Licensed & insured roofer. Free estimates: (330) 942-5791.",
+        "lede": "Roof repair, replacement and storm damage help for Massillon and western Stark County homes and businesses.",
+        "photo": "roof-aerial",
+        "intro": [
+            "Saints Roofing LLC serves homeowners and businesses in Massillon and the surrounding communities of western Stark County. Whether you need a leak fixed, storm damage assessed or a complete new roof, we'll give you an honest recommendation and quality work.",
+            "Massillon has older neighborhoods close to downtown and the Ohio & Erie Canal, along with newer subdivisions in the townships around the city. Each comes with different roofing needs, and we'll inspect your roof before recommending anything.",
+        ],
+        "challenges_title": "Roofing Needs in Massillon",
+        "challenges": [
+            ("Older city homes", "Many homes near downtown Massillon are decades old, with steep roofs, chimneys and worn flashing. A careful inspection shows whether a repair will hold or a replacement makes more sense."),
+            ("Suburban roofs due for replacement", "Homes in the townships around Massillon built in the 1980s through 2000s are often on their original roof, which is now at or past its expected lifespan."),
+            ("Storm damage", "Stark County sees strong thunderstorms with wind and hail. We assess the damage and work with your insurance company to help get your roof repaired or replaced."),
+            ("Commercial buildings", "Flat and low-slope roofs on commercial buildings need different materials and attention than a typical house. We handle commercial repairs and replacements too."),
+        ],
+        "areas": "We serve Massillon and nearby communities, including Perry Township, Jackson Township, Navarre, Brewster, Canal Fulton and Beach City.",
+        "faqs": [
+            ("Do you serve Massillon and western Stark County?",
+             "Yes. We serve Massillon and nearby communities, including Perry and Jackson Townships, Navarre, Brewster, Canal Fulton and Beach City. Call (330) 942-5791 to check whether we cover your address."),
+            ("How do I know if my Massillon home needs a new roof?",
+             "Curling, cracked or missing shingles, granules collecting in the gutters, repeated leaks or daylight in the attic are all signs. If your roof is 20 years old or more, a free inspection will tell you where it stands."),
+            ("Do you work on commercial roofs in Massillon?",
+             "Yes. Along with residential roofing, we handle commercial properties, including flat roofs and metal roofing."),
+        ],
+    },
+    {
+        "slug": "akron-oh",
+        "city": "Akron", "state": "OH", "state_full": "Ohio",
+        "county": "Summit County",
+        "title": "Roofing Contractor Akron, OH | Saints Roofing LLC",
+        "desc": "Roof repair, replacement & storm damage help in Akron, OH and Summit County. Licensed & insured roofer. Free estimates: (330) 942-5791.",
+        "lede": "Residential and commercial roofing for Akron and Summit County: repairs, full replacements and storm damage help.",
+        "photo": "roof-closeup",
+        "intro": [
+            "Saints Roofing LLC serves homeowners and businesses in Akron and the surrounding Summit County communities. From a small leak to a complete tear-off and replacement, we bring careful work and clear communication to every job.",
+            "Much of Akron was built during the rubber boom of the early 1900s, and many of those homes are still standing in neighborhoods like Firestone Park and Goodyear Heights. Older roofs need a roofer who looks past the shingles to the flashing, decking and ventilation underneath.",
+        ],
+        "challenges_title": "What Akron Roofs Deal With",
+        "challenges": [
+            ("Early-1900s homes", "Akron has thousands of homes built in the early 1900s for the city's growing workforce. Steep roofs, multiple layers of old shingles and original wood decking all need a careful look."),
+            ("Chimneys and flashing", "Brick chimneys and aging flashing around vents, dormers and walls are among the most common sources of leaks on older houses. Many can be fixed without replacing the whole roof."),
+            ("Snow, ice and freeze-thaw", "Northeast Ohio winters bring snow load, ice dams and repeated freezing and thawing that work water under shingles. Good ventilation and ice-and-water shield are key."),
+            ("Storm damage", "High winds and hail can damage shingles without obvious signs from the ground. We'll inspect your roof and help you through the insurance process if there's a claim."),
+        ],
+        "areas": "We serve Akron neighborhoods including Highland Square, West Akron, Firestone Park, Goodyear Heights, Ellet, Kenmore and North Hill, along with nearby Cuyahoga Falls, Stow, Tallmadge, Fairlawn and Barberton.",
+        "faqs": [
+            ("Can you replace a roof on an older Akron home?",
+             "Yes. Older homes often have more than one layer of shingles or decking that needs repair. We inspect the roof first and tell you what we find before any work begins, so there are no surprises once the old roof comes off."),
+            ("Do you serve the Akron suburbs?",
+             "Yes. Along with Akron itself, we serve nearby communities including Cuyahoga Falls, Stow, Tallmadge, Fairlawn and Barberton. Call (330) 942-5791 to check whether we cover your address."),
+            ("Do you help Akron homeowners with storm damage insurance claims?",
+             "Yes. We assess storm damage and work with your insurance company to make the claims process as smooth as possible."),
+        ],
+    },
 ]
+
+# Display order (nearest to Poland first): used for nav lists, footer links and the hub.
+ORDER = ["youngstown-oh", "boardman-oh", "warren-oh", "new-castle-pa", "salem-oh",
+         "alliance-oh", "canton-oh", "massillon-oh", "akron-oh"]
+CITIES.sort(key=lambda c: ORDER.index(c["slug"]))
+
+# Photo files: key -> (jpeg fallback, height). WebP versions are <key>-800.webp / <key>-1600.webp.
+PHOTOS = {
+    "1": ("1_compressed.jpeg", 900), "2": ("2_compressed.jpeg", 902), "3": ("3_compressed.jpeg", 902),
+    "4": ("4_compressed.jpeg", 900), "5": ("5_compressed.jpeg", 902), "6": ("6_compressed.jpeg", 900),
+    "about": ("about_compressed.jpeg", 902),
+    "roof-aerial": ("roof-aerial_compressed.jpg", 902), "roof-closeup": ("roof-closeup_compressed.jpg", 902),
+}
 
 SERVICES = [
     ("Roof Replacement", "Complete tear-off and replacement with quality materials, proper underlayment and ventilation."),
@@ -364,7 +522,7 @@ def build_city(c):
                   "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
                                  for q, a in c["faqs"]]}
     out = head(c["title"], c["desc"], path, [service_schema, breadcrumb_schema(crumbs), faq_schema],
-               og_image=f'{c["photo"]}_compressed.jpeg')
+               og_image=PHOTOS[c["photo"]][0])
     out += HEADER
     out += page_hero(f'Roofing Contractor in {E(c["city"])}, {c["state"]}', c["lede"], crumbs)
 
@@ -380,7 +538,7 @@ def build_city(c):
                 <div class="about-image">
                     <picture>
                         <source type="image/webp" srcset="/images/{c["photo"]}-800.webp 800w, /images/{c["photo"]}-1600.webp 1600w" sizes="(max-width: 992px) 100vw, 600px">
-                        <img src="/images/{c["photo"]}_compressed.jpeg" alt="Roofing project completed by Saints Roofing LLC" class="about-photo" width="1600" height="900" loading="lazy" decoding="async">
+                        <img src="/images/{PHOTOS[c["photo"]][0]}" alt="Roofing project completed by Saints Roofing LLC" class="about-photo" width="1600" height="{PHOTOS[c["photo"]][1]}" loading="lazy" decoding="async">
                     </picture>
                 </div>
             </div>
@@ -457,7 +615,7 @@ def build_hub():
     path = "/service-areas/"
     crumbs = [("Home", "/"), ("Service Areas", path)]
     title = "Roofing Service Areas in NE Ohio & Western PA | Saints Roofing"
-    desc = "Saints Roofing LLC serves Youngstown, Boardman, Canton, New Castle, PA and the surrounding Mahoning Valley, Stark County and Lawrence County. Free estimates."
+    desc = "Saints Roofing LLC serves Youngstown, Warren, Canton, Akron, New Castle, PA and communities across the Mahoning Valley and Stark County. Free estimates."
     itemlist = {"@context": "https://schema.org", "@type": "ItemList", "name": "Saints Roofing service areas",
                 "itemListElement": [{"@type": "ListItem", "position": i + 1,
                                      "url": f'{SITE}/{c["slug"]}/', "name": f'Roofing in {c["city"]}, {c["state"]}'}
@@ -465,7 +623,7 @@ def build_hub():
     out = head(title, desc, path, [breadcrumb_schema(crumbs), itemlist])
     out += HEADER
     out += page_hero("Our Roofing Service Areas",
-                     "Based in Poland, OH, we serve homeowners and businesses across the Mahoning Valley, Stark County and Western Pennsylvania.",
+                     "Based in Poland, OH, we serve homeowners and businesses across the Mahoning Valley, Trumbull, Columbiana, Stark and Summit Counties, and Western Pennsylvania.",
                      crumbs)
     cards = "\n".join(f'''                <a href="/{c["slug"]}/" class="service-card area-card">
                     <h3>{c["city"]}, {c["state"]}</h3>
@@ -480,7 +638,7 @@ def build_hub():
             <div class="services-grid two-col">
 {cards}
             </div>
-            <p class="areas-note">We also serve Poland, Warren, Salem, Alliance, Massillon, Akron and the surrounding communities in Northeast Ohio. Not sure if we cover your address? Call <a href="{TEL}">{PHONE}</a>.</p>
+            <p class="areas-note">Our home base is Poland, OH, and we also serve the smaller communities around each of these cities. Not sure if we cover your address? Call <a href="{TEL}">{PHONE}</a>.</p>
         </div>
     </section>
 
