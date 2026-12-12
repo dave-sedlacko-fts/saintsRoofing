@@ -41,7 +41,7 @@ CITIES = [
             ("Northeast Ohio winters", "Repeated freeze-thaw cycles, heavy snow and ice dams along the eaves work water under shingles and into the attic. Good ventilation and proper ice-and-water protection make a big difference."),
             ("Spring and summer storms", "High winds and hail can lift or crack shingles without obvious damage from the ground. We'll inspect it and help you through the insurance process if there's a claim."),
         ],
-        "areas": "We work throughout Youngstown, including the North Side, South Side, West Side and East Side, the Mill Creek Park area, and nearby Austintown, Boardman, Campbell, Struthers and Poland.",
+        "areas": "We work throughout Youngstown, including the North Side, South Side, West Side and East Side, the Mill Creek Park area, and nearby Austintown, Boardman, Campbell, Struthers, Girard and Poland.",
         "faqs": [
             ("Can you replace a roof on an older Youngstown home?",
              "Yes. Older homes often have more than one layer of shingles or decking that needs repair. We inspect the roof first and tell you what we find before any work begins, so there are no surprises once the old roof comes off."),
@@ -157,7 +157,7 @@ CITIES = [
             ("Original roofs in the townships", "Houses in Howland, Champion, Bazetta and Cortland built in the 1980s through 2000s are often on their original shingles, which are now at or past their expected life."),
             ("Wind and storm damage", "Strong spring and summer storms can lift and crease shingles. We'll inspect your roof and work with your insurance company if there's a claim."),
         ],
-        "areas": "We serve Warren and nearby Trumbull County communities, including Howland Township, Champion, Bazetta, Cortland, Niles, Lordstown and Newton Falls.",
+        "areas": "We serve Warren and nearby Trumbull County communities, including Howland Township, Girard, Champion, Bazetta, Cortland, Niles, Lordstown and Newton Falls.",
         "faqs": [
             ("Do you serve all of Trumbull County?",
              "We serve Warren and the surrounding Trumbull County communities, including Howland, Champion, Bazetta, Cortland, Niles, Lordstown and Newton Falls. Call (330) 942-5791 to check whether we cover your address."),
@@ -427,7 +427,7 @@ FOOTER = f'''    <footer class="footer">
                 <a href="/service-areas/">Service Areas:</a>
 {city_links_html()}
             </div>
-            <p class="footer-areas">Serving Youngstown, Boardman, Poland, Warren, Salem, Canton, Massillon, Alliance, Akron, the Mahoning Valley &amp; New Castle, PA</p>
+            <p class="footer-areas">Serving Youngstown, Austintown, Boardman, Poland, Struthers, Girard, Warren, Salem, Canton, Massillon, Alliance, Akron, the Mahoning Valley &amp; New Castle, PA</p>
             <div class="footer-bottom">
                 <p>&copy; 2026 Saints Roofing LLC. All rights reserved.</p>
             </div>
