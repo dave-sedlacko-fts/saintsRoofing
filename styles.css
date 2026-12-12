@@ -474,6 +474,12 @@ picture {
     font-weight: 600;
 }
 
+.contact-address {
+    font-style: normal;
+    color: var(--color-text-light);
+    margin-bottom: 4px;
+}
+
 .contact-item a:hover {
     color: #b8993e;
 }

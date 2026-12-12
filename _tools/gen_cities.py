@@ -412,7 +412,7 @@ FOOTER = f'''    <footer class="footer">
             </div>
             <address class="footer-contact">
                 <span>Saints Roofing LLC</span>
-                <span>Poland, OH</span>
+                <span>70 W McKinley Way, Poland, OH 44514</span>
                 <a href="{TEL}">{PHONE}</a>
                 <a href="mailto:{EMAIL}">{EMAIL}</a>
             </address>
@@ -498,7 +498,8 @@ def estimate_section(page_label, city=None, area_text=None):
                 <div class="contact-info">
                     <div class="contact-item">
                         <h3>Service Area</h3>
-                        <p>Based in Poland, OH</p>
+                        <address class="contact-address">Saints Roofing LLC<br>70 W McKinley Way<br>Poland, OH 44514</address>
+                        <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Saints+Roofing+LLC%2C+70+W+McKinley+Way%2C+Poland%2C+OH+44514" target="_blank" rel="noopener">Get directions</a></p>
                         <p>Serving {area} &amp; surrounding areas. <a href="/service-areas/">See all service areas</a></p>
                     </div>
                     <div class="contact-item">
@@ -555,7 +556,10 @@ def build_city(c):
         "serviceType": "Roofing contractor",
         "url": SITE + path,
         "provider": {"@id": BIZ_ID, "@type": "RoofingContractor", "name": "Saints Roofing LLC",
-                     "telephone": "+1-330-942-5791", "url": SITE + "/"},
+                     "telephone": "+1-330-942-5791", "url": SITE + "/",
+                     "address": {"@type": "PostalAddress", "streetAddress": "70 W McKinley Way",
+                                 "addressLocality": "Poland", "addressRegion": "OH",
+                                 "postalCode": "44514", "addressCountry": "US"}},
         "areaServed": {"@type": "City", "name": c["city"],
                        "containedInPlace": {"@type": "AdministrativeArea", "name": f'{c["county"]}, {c["state_full"]}'}},
         "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Roofing services",
